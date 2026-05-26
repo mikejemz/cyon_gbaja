@@ -1,0 +1,58 @@
+/* URL IMPORTS (SUCH AS FONT IMPORTS) SHOULD BE KEPT ABOVE TAILWIND IMPORTS - DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+/* PLEASE NOTE: THESE TAILWIND IMPORTS SHOULD NEVER BE DELETED - DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* DO NOT DELETE THESE TAILWIND IMPORTS, OTHERWISE THE STYLING WILL NOT RENDER AT ALL - DO NOT DELETE THIS COMMENT */
+
+:root {
+  --color-terracotta: #B8956A;
+  --color-gold: #C9A961;
+  --color-deep-purple: #1F5F3F;
+  --color-olive: #7BA98A;
+  --color-cream: #F5EFE0;
+  --color-warm-white: #FBF8F1;
+  --color-brown: #3A2817;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-warm-white);
+  color: #3A2E1F;
+}
+/* African Pattern Backgrounds */
+.pattern-adinkra {
+  background-image: 
+    repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(184, 149, 106, 0.04) 35px, rgba(184, 149, 106, 0.04) 70px),
+    repeating-linear-gradient(-45deg, transparent, transparent 35px, rgba(201, 169, 97, 0.04) 35px, rgba(201, 169, 97, 0.04) 70px);
+}
+.pattern-geometric {
+  background-image: 
+    linear-gradient(30deg, rgba(184, 149, 106, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(184, 149, 106, 0.06) 87.5%, rgba(184, 149, 106, 0.06)),
+    linear-gradient(150deg, rgba(184, 149, 106, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(184, 149, 106, 0.06) 87.5%, rgba(184, 149, 106, 0.06)),
+    linear-gradient(30deg, rgba(184, 149, 106, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(184, 149, 106, 0.06) 87.5%, rgba(184, 149, 106, 0.06)),
+    linear-gradient(150deg, rgba(184, 149, 106, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(184, 149, 106, 0.06) 87.5%, rgba(184, 149, 106, 0.06));
+  background-size: 80px 140px;
+  background-position: 0 0, 0 0, 40px 70px, 40px 70px;
+}
+.gradient-hero {
+  background: linear-gradient(135deg, var(--color-terracotta) 0%, var(--color-deep-purple) 100%);
+}
+/* Smooth page transitions */
+.page-transition {
+  animation: fadeIn 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
