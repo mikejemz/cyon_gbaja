@@ -1,6 +1,6 @@
 import React from 'react';
-import { MapPinIcon, MailIcon, PhoneIcon } from 'lucide-react';
-const LOGO_URL = "/Screenshot_2026-05-26_193619.png";
+import { MapPinIcon, MailIcon, PhoneIcon, InstagramIcon } from 'lucide-react';
+const LOGO_URL = "/cyon_gbaja.png";
 
 export function Footer() {
   return (
@@ -54,7 +54,7 @@ export function Footer() {
               <div className="flex items-start space-x-2">
                 <MapPinIcon className="w-4 h-4 mt-1 text-[var(--color-gold)] flex-shrink-0" />
                 <span className="text-gray-300">
-                  St. Anthony's Catholic Church, Gbaja, Lagos, Nigeria
+                  St. Anthony's Catholic Church, Gbaja, Surulere, Lagos, Nigeria
                 </span>
               </div>
               <div className="flex items-center space-x-2">
@@ -62,8 +62,12 @@ export function Footer() {
                 <span className="text-gray-300">cyon.gbaja@stanthonys.org</span>
               </div>
               <div className="flex items-center space-x-2">
+                <InstagramIcon className="w-4 h-4 text-[var(--color-gold)] flex-shrink-0" />
+                <span className="text-gray-300"><a href="https://www.instagram.com/cyontvgbaja?igsh=Nzd6dW43czJxYmRm" target="_blank" rel="noopener noreferrer">@cyontvgbaja</a></span>
+              </div>
+              <div className="flex items-center space-x-2">
                 <PhoneIcon className="w-4 h-4 text-[var(--color-gold)] flex-shrink-0" />
-                <span className="text-gray-300">+234 XXX XXX XXXX</span>
+                <span className="text-gray-300">+234 905 070 6590, +234 802 955 7358</span>
               </div>
             </div>
           </div>
