@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { MenuIcon, XIcon } from 'lucide-react';
-const LOGO_URL = "/Screenshot_2026-05-26_193619.png";
+const LOGO_URL = "/cyon_gbaja.png";
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
